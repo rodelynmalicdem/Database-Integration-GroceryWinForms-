@@ -1,0 +1,15 @@
+C:\Users\BACHELORS REALTY\source\repos\GroceryWinForms\GroceryWinForms\bin\Debug\GroceryWinForms.exe.config
+C:\Users\BACHELORS REALTY\source\repos\GroceryWinForms\GroceryWinForms\bin\Debug\GroceryWinForms.exe
+C:\Users\BACHELORS REALTY\source\repos\GroceryWinForms\GroceryWinForms\bin\Debug\GroceryWinForms.pdb
+C:\Users\BACHELORS REALTY\source\repos\GroceryWinForms\GroceryWinForms\bin\Debug\EntityFramework.dll
+C:\Users\BACHELORS REALTY\source\repos\GroceryWinForms\GroceryWinForms\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\BACHELORS REALTY\source\repos\GroceryWinForms\GroceryWinForms\bin\Debug\EntityFramework.xml
+C:\Users\BACHELORS REALTY\source\repos\GroceryWinForms\GroceryWinForms\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\BACHELORS REALTY\source\repos\GroceryWinForms\GroceryWinForms\obj\Debug\GroceryWinForms.csproj.AssemblyReference.cache
+C:\Users\BACHELORS REALTY\source\repos\GroceryWinForms\GroceryWinForms\obj\Debug\GroceryWinForms.Form2.resources
+C:\Users\BACHELORS REALTY\source\repos\GroceryWinForms\GroceryWinForms\obj\Debug\GroceryWinForms.Properties.Resources.resources
+C:\Users\BACHELORS REALTY\source\repos\GroceryWinForms\GroceryWinForms\obj\Debug\GroceryWinForms.csproj.GenerateResource.cache
+C:\Users\BACHELORS REALTY\source\repos\GroceryWinForms\GroceryWinForms\obj\Debug\GroceryWinForms.csproj.CoreCompileInputs.cache
+C:\Users\BACHELORS REALTY\source\repos\GroceryWinForms\GroceryWinForms\obj\Debug\GroceryW.91486827.Up2Date
+C:\Users\BACHELORS REALTY\source\repos\GroceryWinForms\GroceryWinForms\obj\Debug\GroceryWinForms.exe
+C:\Users\BACHELORS REALTY\source\repos\GroceryWinForms\GroceryWinForms\obj\Debug\GroceryWinForms.pdb

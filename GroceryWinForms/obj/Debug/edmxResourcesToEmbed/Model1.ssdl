@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="GroceryDbModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="CategoryT">
+    <Key>
+      <PropertyRef Name="CategoryId" />
+    </Key>
+    <Property Name="CategoryId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CategoryName" Type="varchar" MaxLength="50" />
+    <Property Name="CategoryDescription" Type="varchar" MaxLength="100" />
+  </EntityType>
+  <EntityType Name="GroceryItemT">
+    <Key>
+      <PropertyRef Name="ProductId" />
+    </Key>
+    <Property Name="ProductId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CategoryId" Type="int" />
+    <Property Name="ProdName" Type="varchar" MaxLength="50" />
+    <Property Name="Price" Type="decimal" Precision="10" Scale="2" />
+  </EntityType>
+  <EntityType Name="UsersT">
+    <Key>
+      <PropertyRef Name="UserId" />
+    </Key>
+    <Property Name="UserId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CategoryId" Type="int" />
+    <Property Name="FirstName" Type="varchar" MaxLength="50" />
+    <Property Name="LastName" Type="varchar" MaxLength="50" />
+    <Property Name="Address" Type="varchar" MaxLength="100" />
+    <Property Name="UserName" Type="varchar" MaxLength="50" />
+    <Property Name="Password" Type="varchar" MaxLength="50" />
+  </EntityType>
+  <Association Name="FK__GroceryIt__Categ__619B8048">
+    <End Role="CategoryT" Type="Self.CategoryT" Multiplicity="0..1" />
+    <End Role="GroceryItemT" Type="Self.GroceryItemT" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="CategoryT">
+        <PropertyRef Name="CategoryId" />
+      </Principal>
+      <Dependent Role="GroceryItemT">
+        <PropertyRef Name="CategoryId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="GroceryDbModelStoreContainer">
+    <EntitySet Name="CategoryT" EntityType="Self.CategoryT" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="GroceryItemT" EntityType="Self.GroceryItemT" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="UsersT" EntityType="Self.UsersT" Schema="dbo" store:Type="Tables" />
+    <AssociationSet Name="FK__GroceryIt__Categ__619B8048" Association="Self.FK__GroceryIt__Categ__619B8048">
+      <End Role="CategoryT" EntitySet="CategoryT" />
+      <End Role="GroceryItemT" EntitySet="GroceryItemT" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>
